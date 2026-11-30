@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-23T16:51:20.792Z",
-  "run_id": "2026-11-23T16-51-17-946Z",
-  "snapshot_file": "banks-headquarters-2026-11-23T16-51-17-946Z.json",
+  "generated_at": "2026-11-30T17:47:22.669Z",
+  "run_id": "2026-11-30T17-47-21-041Z",
+  "snapshot_file": "banks-headquarters-2026-11-30T17-47-21-041Z.json",
   "totals": {
-    "banks": 472,
+    "banks": 473,
     "with_address": 445,
-    "without_address": 27,
-    "coverage_total": 0.9427966101694916
+    "without_address": 28,
+    "coverage_total": 0.9408033826638478
   },
   "deltas": {
-    "previous_with_address": 443,
+    "previous_with_address": 445,
     "previous_without_address": 27,
-    "new_nulls": 0,
+    "new_nulls": 1,
     "recovered_addresses": 0
   },
   "conflicts": {
